@@ -125,19 +125,6 @@
       "grant:startup-accelerator-grant"
     ],
     "news": [
-      "news:https://decrypt.co/379033/morning-minute-bitcoin-hits-86000-as-oil-slides-and-etfs-bid",
-      "news:https://decrypt.co/379032/north-koreas-fake-job-interviews-drained-11m-from-7000-crypto-wallets",
-      "news:https://decrypt.co/379030/cftc-staff-advisory-says-prediction-market-mention-contracts-invite-manipulation",
-      "news:https://decrypt.co/379021/former-polish-police-officer-charged-as-zondacrypto-probe-searches-fuel-depot",
-      "news:https://cryptoslate.com/solana-moves-alpenglow-into-testnet-as-sol-nears-january-highs/",
-      "news:https://cryptoslate.com/altcoin-demand-faces-18b-threat-as-flows-move-into-rwa-perps-while-only-19-of-traders-keep-altcoins/",
-      "news:https://cryptoslate.com/sofis-mastercard-stablecoin-settlement-is-live-but-its-25-billion-figure-is-still-a-projection/",
-      "news:https://cryptoslate.com/europes-central-banks-want-to-scrap-this-stablecoin-reserve-safeguard/",
-      "news:https://cryptoslate.com/coinbase-traced-1-1-million-crypto-trail-behind-ai-phishing-service-eviltokens/",
-      "news:https://cointelegraph.com/news/stablecoin-adoption-bank-level-protections-visa?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "news:https://cointelegraph.com/news/bitwise-lighter-lit-etp-europe-xetra?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "news:https://cointelegraph.com/news/nyse-blockchaincom-team-up-to-bring-tokenized-us-stocks-to-crypto-users?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "news:https://cointelegraph.com/markets/bitcoin-long-liquidations-hit-280m-as-btc-price-dips-under-84k?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "news:https://decrypt.co/379093/15-6-billion-bitcoin-options-expire-friday-what-means",
       "news:https://decrypt.co/379091/borrow-against-bitcoin-fixed-rate-coinbase-morpho",
       "news:https://decrypt.co/379089/crypto-exchange-that-invented-100x-leverage-is-no-more-heres-what-bitmex-users-need-to-know",
@@ -3124,7 +3111,20 @@
       "news:https://cryptoslate.com/new-york-bans-ai-toys-that-form-emotional-relationships-with-children/",
       "news:https://cryptoslate.com/teaching-an-ai-to-translate-into-lao-broke-its-thai-translations/",
       "news:https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "news:https://cryptoslate.com/grayscale-ethereum-etf-cash-redemptions-staked-ether/"
+      "news:https://cryptoslate.com/grayscale-ethereum-etf-cash-redemptions-staked-ether/",
+      "news:https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "news:https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "news:https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "news:https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+      "news:https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
+      "news:https://cryptoslate.com/euro-area-bank-loans-synthetic-risk-transfers/",
+      "news:https://cryptoslate.com/this-bitcoin-treasury-sold-7-23-btc-and-still-raised-its-bitcoin-per-share/",
+      "news:https://cryptoslate.com/sp-cuts-frances-credit-outlook-what-bitcoin-traders-should-watch-monday/",
+      "news:https://cryptoslate.com/texas-bitcoin-mine-power-cap-corsicana/",
+      "news:https://cryptoslate.com/a-mirrored-tabletop-left-two-ai-robot-controllers-unable-to-stack-blocks/",
+      "news:https://cryptoslate.com/bitcoin-lightning-fix-targets-funds-routing-nodes-could-lose-after-a-crash/",
+      "news:https://cryptoslate.com/the-secs-custody-proposal-could-leave-some-client-crypto-unstaked/",
+      "news:https://cryptoslate.com/why-bitcoin-core-users-need-a-fresh-backup-after-first-time-wallet-encryption/"
     ]
   },
   "init": {
