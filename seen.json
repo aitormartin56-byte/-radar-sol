@@ -125,13 +125,6 @@
       "grant:startup-accelerator-grant"
     ],
     "news": [
-      "news:https://decrypt.co/379093/15-6-billion-bitcoin-options-expire-friday-what-means",
-      "news:https://decrypt.co/379091/borrow-against-bitcoin-fixed-rate-coinbase-morpho",
-      "news:https://decrypt.co/379089/crypto-exchange-that-invented-100x-leverage-is-no-more-heres-what-bitmex-users-need-to-know",
-      "news:https://decrypt.co/379081/canada-six-biggest-banks-shared-digital-dollar-network",
-      "news:https://decrypt.co/379080/nyse-taps-blockchain-com-to-reach-crypto-investors-with-tokenized-stocks-etfs",
-      "news:https://decrypt.co/379073/americans-stablecoins-bank-protections-visa",
-      "news:https://decrypt.co/379048/bitcoin-dips-but-forks-are-flying-bch-bsv",
       "news:https://decrypt.co/379070/blackrock-ai-agents-crypto-next-demand-wave",
       "news:https://cryptoslate.com/nearly-20-million-in-xrp-drained-from-6678-wallets-across-six-attack-waves/",
       "news:https://cryptoslate.com/coinbase-stock-tokens-passed-1-billion-in-reported-trades-but-their-exit-depth-remains-unproven/",
@@ -3124,7 +3117,14 @@
       "news:https://cryptoslate.com/a-mirrored-tabletop-left-two-ai-robot-controllers-unable-to-stack-blocks/",
       "news:https://cryptoslate.com/bitcoin-lightning-fix-targets-funds-routing-nodes-could-lose-after-a-crash/",
       "news:https://cryptoslate.com/the-secs-custody-proposal-could-leave-some-client-crypto-unstaked/",
-      "news:https://cryptoslate.com/why-bitcoin-core-users-need-a-fresh-backup-after-first-time-wallet-encryption/"
+      "news:https://cryptoslate.com/why-bitcoin-core-users-need-a-fresh-backup-after-first-time-wallet-encryption/",
+      "news:https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "news:https://cryptoslate.com/tether-converts-pre-funded-warrants-into-nearly-120-million-rumble-shares/",
+      "news:https://cryptoslate.com/zcash-proposal-would-close-an-older-privacy-pool-to-deposits-and-keep-withdrawals-open/",
+      "news:https://cryptoslate.com/a-27-billion-parameter-ai-model-runs-faster-on-some-pcs-without-a-graphics-card/",
+      "news:https://cryptoslate.com/indias-scaler-used-ai-agents-to-make-about-650000-call-attempts-in-three-months/",
+      "news:https://cryptoslate.com/a-uk-bill-could-help-recover-stablecoins-from-self-hosted-wallets/",
+      "news:https://cryptoslate.com/xrp-ledger-could-switch-on-lending-as-early-as-dec-11-which-loans-would-use-xrp/"
     ]
   },
   "init": {
