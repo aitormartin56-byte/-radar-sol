@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T01:08:58.000Z",
+  "updated_at": "2026-11-30T10:19:47.000Z",
   "counts": {
     "bounties": 4,
     "grants": 47,
@@ -8,25 +8,13 @@
   "bounties": [
     {
       "kind": "bounty",
-      "title": "Create an Engaging X Thread Introducing Anna AI Messenger",
-      "reward": "250 USDC",
-      "type": "bounty",
-      "sponsor": "Anna",
-      "deadline": "2026-11-30T22:59:59.999Z",
-      "time_left": "cierra en 21h",
-      "submissions": 781,
-      "url": "https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1",
-      "featured": false
-    },
-    {
-      "kind": "bounty",
       "title": "Create Content About KriptoK · 200 USDC Creator Challenge",
       "reward": "200 USDC",
       "type": "bounty",
       "sponsor": "KriptoK",
       "deadline": "2026-12-02T20:59:59.000Z",
       "time_left": "cierra en 2 días",
-      "submissions": 400,
+      "submissions": 403,
       "url": "https://superteam.fun/earn/listing/kriptok-creator-challenge-01",
       "featured": false
     },
@@ -38,7 +26,7 @@
       "sponsor": "CapsGame",
       "deadline": "2026-12-07T16:59:59.999Z",
       "time_left": "cierra en 7 días",
-      "submissions": 117,
+      "submissions": 123,
       "url": "https://superteam.fun/earn/listing/publish-capsgame-review-for-solana-audience-video-or-x-thread",
       "featured": false
     },
@@ -50,9 +38,21 @@
       "sponsor": "Raenest",
       "deadline": "2026-12-13T22:59:59.000Z",
       "time_left": "cierra en 13 días",
-      "submissions": 338,
+      "submissions": 341,
       "url": "https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation",
       "featured": true
+    },
+    {
+      "kind": "bounty",
+      "title": "Create an Engaging X Thread Introducing Anna AI Messenger",
+      "reward": "250 USDC",
+      "type": "bounty",
+      "sponsor": "Anna",
+      "deadline": "2026-12-14T22:59:59.999Z",
+      "time_left": "cierra en 14 días",
+      "submissions": 794,
+      "url": "https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1",
+      "featured": false
     }
   ],
   "grants": [

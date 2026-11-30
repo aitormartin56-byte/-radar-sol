@@ -125,15 +125,6 @@
       "grant:startup-accelerator-grant"
     ],
     "news": [
-      "news:https://decrypt.co/379070/blackrock-ai-agents-crypto-next-demand-wave",
-      "news:https://cryptoslate.com/nearly-20-million-in-xrp-drained-from-6678-wallets-across-six-attack-waves/",
-      "news:https://cryptoslate.com/coinbase-stock-tokens-passed-1-billion-in-reported-trades-but-their-exit-depth-remains-unproven/",
-      "news:https://cryptoslate.com/stablecoins-hold-nearly-200-billion-in-us-debt-but-money-funds-bought-the-surge/",
-      "news:https://cryptoslate.com/coin-metrics-corrected-19-months-of-bitcoin-etf-wallet-data-without-saying-how-much-changed-publicly/",
-      "news:https://cryptoslate.com/bitcoin-etfs-just-erased-a-5-7-billion-hole-but-profit-taking-is-swallowing-the-new-demand/",
-      "news:https://cointelegraph.com/news/sec-mark-uyeda-agency-dropped-crypto-cases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "news:https://cointelegraph.com/news/former-hack-vc-partner-hsin-ju-chuang-found-dead?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "news:https://cointelegraph.com/news/us-lawmakers-gaming-states-supreme-court-kalshi-prediction-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "news:https://cointelegraph.com/news/trump-discloses-up-to-100k-strategy-stock-purchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "news:https://decrypt.co/379120/china-probes-deepseek-moonshot-data-leaks-anthropic-claude",
       "news:https://decrypt.co/379122/metas-muse-ai-agent-user-private-imessages-lied-how",
@@ -3124,7 +3115,16 @@
       "news:https://cryptoslate.com/a-27-billion-parameter-ai-model-runs-faster-on-some-pcs-without-a-graphics-card/",
       "news:https://cryptoslate.com/indias-scaler-used-ai-agents-to-make-about-650000-call-attempts-in-three-months/",
       "news:https://cryptoslate.com/a-uk-bill-could-help-recover-stablecoins-from-self-hosted-wallets/",
-      "news:https://cryptoslate.com/xrp-ledger-could-switch-on-lending-as-early-as-dec-11-which-loans-would-use-xrp/"
+      "news:https://cryptoslate.com/xrp-ledger-could-switch-on-lending-as-early-as-dec-11-which-loans-would-use-xrp/",
+      "news:https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "news:https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "news:https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "news:https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "news:https://cryptoslate.com/bitcoin-etfs-face-major-trading-overhaul-after-record-5-8-billion-investor-exodus/",
+      "news:https://cryptoslate.com/new-york-asks-fed-to-let-some-stablecoin-issuers-return-to-state-oversight/",
+      "news:https://cryptoslate.com/a-solana-update-can-cut-off-one-supply-feed-while-servers-still-look-healthy/",
+      "news:https://cryptoslate.com/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out/",
+      "news:https://cryptoslate.com/brazils-stock-exchange-wants-a-stablecoin-to-settle-tokenized-trades-around-the-clock/"
     ]
   },
   "init": {
