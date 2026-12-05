@@ -131,9 +131,6 @@
       "grant:startup-accelerator-grant"
     ],
     "news": [
-      "news:https://decrypt.co/379584/openai-ai-agents-computers-devday-2026-everything-announced",
-      "news:https://decrypt.co/379575/crypto-etfs-surge-bitcoin-adds-nearly-3-billion",
-      "news:https://decrypt.co/379561/bbc-director-general-ai-generated-doctor-who-pretty-good",
       "news:https://decrypt.co/379549/red-september-curse-over-bitcoin-best-returns-record",
       "news:https://cryptoslate.com/el-salvador-targets-9-billion-in-transfers-but-chooses-stablecoins/",
       "news:https://cryptoslate.com/tether-claims-550-million-in-iran-freezes-but-35-million-slipped-past-senate/",
@@ -3130,7 +3127,10 @@
       "news:https://cryptoslate.com/i-called-a-49000-bitcoin-bottom-it-fell-below-42000/",
       "news:https://cryptoslate.com/metaplanet-could-sell-thousands-of-bitcoin-just-as-it-stops-letting-investors-track-its-wallets/",
       "news:https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/",
-      "news:https://cryptoslate.com/bitcoins-quantum-threat-could-expose-a-hidden-weakness-in-blackrocks-38-billion-etf/"
+      "news:https://cryptoslate.com/bitcoins-quantum-threat-could-expose-a-hidden-weakness-in-blackrocks-38-billion-etf/",
+      "news:https://cryptoslate.com/firelight-drew-nearly-45-million-in-requests-to-renew-defi-protection-as-xrp-fell/",
+      "news:https://cryptoslate.com/not-satoshi-bitcoin-wallet-moves-50-btc-mined-in-2009/",
+      "news:https://cryptoslate.com/eclairs-lightning-security-patch-requires-bitcoin-core-32-x/"
     ]
   },
   "init": {
