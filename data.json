@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T08:49:46.000Z",
+  "updated_at": "2026-12-05T17:47:36.000Z",
   "counts": {
     "bounties": 4,
     "grants": 47,
@@ -13,8 +13,8 @@
       "type": "bounty",
       "sponsor": "Aqevu",
       "deadline": "2026-12-05T22:59:59.999Z",
-      "time_left": "cierra en 14h",
-      "submissions": 382,
+      "time_left": "cierra en 5h",
+      "submissions": 422,
       "url": "https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-aqevu",
       "featured": false
     },
@@ -25,8 +25,8 @@
       "type": "bounty",
       "sponsor": "CapsGame",
       "deadline": "2026-12-07T16:59:59.999Z",
-      "time_left": "cierra en 2 días",
-      "submissions": 225,
+      "time_left": "cierra en 1 día",
+      "submissions": 235,
       "url": "https://superteam.fun/earn/listing/publish-capsgame-review-for-solana-audience-video-or-x-thread",
       "featured": false
     },
@@ -38,7 +38,7 @@
       "sponsor": "Raenest",
       "deadline": "2026-12-13T22:59:59.000Z",
       "time_left": "cierra en 8 días",
-      "submissions": 456,
+      "submissions": 464,
       "url": "https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation",
       "featured": true
     },
@@ -50,7 +50,7 @@
       "sponsor": "Anna",
       "deadline": "2026-12-14T22:59:59.999Z",
       "time_left": "cierra en 9 días",
-      "submissions": 944,
+      "submissions": 955,
       "url": "https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1",
       "featured": false
     }
