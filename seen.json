@@ -131,14 +131,6 @@
       "grant:startup-accelerator-grant"
     ],
     "news": [
-      "news:https://cointelegraph.com/markets/us-crypto-etf-inflows-cool-bitcoin-ether-solana-xrp?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "news:https://cointelegraph.com/markets/bitcoin-bounces-to-84k-after-us-30-year-bond-yield-sets-24-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "news:https://cointelegraph.com/news/greece-first-mica-entrants-hcmc-binance-lagarde?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "news:https://cointelegraph.com/news/bitmine-ether-supply-target-early-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "news:https://decrypt.co/379541/bitcoin-hovers-at-84k-as-treasury-yields-hold-near-multi-year-highs",
-      "news:https://decrypt.co/379526/morning-minute-citi-and-coinbase-just-made-stablecoins-invisible",
-      "news:https://decrypt.co/379523/canadas-crypto-king-aiden-pleterski-to-represent-himself-at-fraud-trial",
-      "news:https://decrypt.co/379516/coinbase-now-owns-every-layer-of-its-derivatives-stack-after-cftc-approval",
       "news:https://cryptoslate.com/bitcoins-84000-wall-gets-harder-to-break-as-etf-inflows-sink-to-31-million/",
       "news:https://cryptoslate.com/zano-rollback-removes-month-of-transactions-personal-funds-recovery/",
       "news:https://cryptoslate.com/solana-250ms-validator-vote-credits/",
@@ -3130,7 +3122,15 @@
       "news:https://cryptoslate.com/bitcoin-breaks-below-50000-for-the-first-time-since-2024-after-record-4-billion-capitulation/",
       "news:https://cryptoslate.com/why-stealing-satoshis-1-1-million-bitcoin-could-require-cracking-22000-separate-keys/",
       "news:https://cryptoslate.com/elon-musk-says-your-bitcoin-is-safe-but-developers-are-rushing-to-strengthen-its-defenses/",
-      "news:https://cryptoslate.com/cftc-wants-bitcoin-derivatives-traders-to-use-brokers-even-when-they-fully-fund-their-own-trades/"
+      "news:https://cryptoslate.com/cftc-wants-bitcoin-derivatives-traders-to-use-brokers-even-when-they-fully-fund-their-own-trades/",
+      "news:https://cointelegraph.com/markets/us-crypto-etf-inflows-cool-bitcoin-ether-solana-xrp?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound",
+      "news:https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "news:https://cryptoslate.com/ai-boom-dot-com-lessons/",
+      "news:https://cryptoslate.com/ethereums-anti-censorship-upgrade-loses-support-from-two-of-its-own-authors-as-quantum-concerns-mount/",
+      "news:https://cryptoslate.com/ai-helps-doctors-detect-stage-1-lung-cancer-missed-in-a-routine-chest-x-ray-report/",
+      "news:https://cryptoslate.com/bitcoin-developers-identify-three-changes-needed-to-enable-quantum-resistant-transactions/",
+      "news:https://cryptoslate.com/how-bitwise-plans-to-handle-redemptions-with-99-99-of-its-solana-etf-assets-staked/",
+      "news:https://cryptoslate.com/xrp-is-just-2-2-away-from-triggering-a-margin-call-on-a-41-6-million-maple-finance-loan/"
     ]
   },
   "init": {
