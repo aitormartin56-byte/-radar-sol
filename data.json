@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T22:03:47.000Z",
+  "updated_at": "2026-12-11T11:41:48.000Z",
   "counts": {
     "bounties": 3,
     "grants": 47,
@@ -13,8 +13,8 @@
       "type": "bounty",
       "sponsor": "Raenest",
       "deadline": "2026-12-13T22:59:59.000Z",
-      "time_left": "cierra en 3 días",
-      "submissions": 606,
+      "time_left": "cierra en 2 días",
+      "submissions": 673,
       "url": "https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation",
       "featured": true
     },
@@ -25,8 +25,8 @@
       "type": "bounty",
       "sponsor": "Corium",
       "deadline": "2026-12-14T22:59:59.000Z",
-      "time_left": "cierra en 4 días",
-      "submissions": 200,
+      "time_left": "cierra en 3 días",
+      "submissions": 264,
       "url": "https://superteam.fun/earn/listing/write-the-best-x-thread-or-article-about-corium",
       "featured": false
     },
@@ -37,8 +37,8 @@
       "type": "bounty",
       "sponsor": "Anna",
       "deadline": "2026-12-14T22:59:59.999Z",
-      "time_left": "cierra en 4 días",
-      "submissions": 1133,
+      "time_left": "cierra en 3 días",
+      "submissions": 1173,
       "url": "https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1",
       "featured": false
     }
