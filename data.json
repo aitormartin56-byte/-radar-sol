@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T01:14:52.000Z",
+  "updated_at": "2026-12-14T16:08:05.000Z",
   "counts": {
     "bounties": 2,
     "grants": 47,
@@ -13,8 +13,8 @@
       "type": "bounty",
       "sponsor": "Corium",
       "deadline": "2026-12-14T22:59:59.000Z",
-      "time_left": "cierra en 21h",
-      "submissions": 409,
+      "time_left": "cierra en 6h",
+      "submissions": 465,
       "url": "https://superteam.fun/earn/listing/write-the-best-x-thread-or-article-about-corium",
       "featured": false
     },
@@ -25,8 +25,8 @@
       "type": "bounty",
       "sponsor": "Anna",
       "deadline": "2026-12-14T22:59:59.999Z",
-      "time_left": "cierra en 21h",
-      "submissions": 1299,
+      "time_left": "cierra en 6h",
+      "submissions": 1330,
       "url": "https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1",
       "featured": false
     }
