@@ -1,36 +1,11 @@
 {
-  "updated_at": "2026-12-14T16:08:05.000Z",
+  "updated_at": "2026-12-15T12:55:39.000Z",
   "counts": {
-    "bounties": 2,
+    "bounties": 0,
     "grants": 47,
     "news": 0
   },
-  "bounties": [
-    {
-      "kind": "bounty",
-      "title": "Write the Best X Thread or Article About Corium",
-      "reward": "350 USDC",
-      "type": "bounty",
-      "sponsor": "Corium",
-      "deadline": "2026-12-14T22:59:59.000Z",
-      "time_left": "cierra en 6h",
-      "submissions": 465,
-      "url": "https://superteam.fun/earn/listing/write-the-best-x-thread-or-article-about-corium",
-      "featured": false
-    },
-    {
-      "kind": "bounty",
-      "title": "Create an Engaging X Thread Introducing Anna AI Messenger",
-      "reward": "250 USDC",
-      "type": "bounty",
-      "sponsor": "Anna",
-      "deadline": "2026-12-14T22:59:59.999Z",
-      "time_left": "cierra en 6h",
-      "submissions": 1330,
-      "url": "https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1",
-      "featured": false
-    }
-  ],
+  "bounties": [],
   "grants": [
     {
       "kind": "grant",
