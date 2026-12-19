@@ -134,10 +134,6 @@
       "grant:startup-accelerator-grant"
     ],
     "news": [
-      "news:https://cryptoslate.com/secs-tokenized-stock-exemption-leaves-key-price-feed-choices-to-venues/",
-      "news:https://cryptoslate.com/bitcoin-ethereum-and-solana-etfs-lose-1-25-billion-as-xrp-extends-13-week-inflow-streak/",
-      "news:https://cryptoslate.com/new-iphone-spyware-can-hunt-for-crypto-wallets-and-extract-their-data-every-15-seconds/",
-      "news:https://cryptoslate.com/who-prices-a-stock-index-when-its-shares-arent-trading/",
       "news:https://cointelegraph.com/news/saylors-teases-strategy-bitcoin-buying-after-ending-september-with-strc-buybacks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "news:https://decrypt.co/380653/tokenized-stocks-show-real-demand-but-remain-volatile-and-illiquid-imf-finds",
       "news:https://cryptoslate.com/aaves-yield-collateral-markets-reveal-a-thin-cushion-before-liquidation/",
@@ -3133,7 +3129,11 @@
       "news:https://cryptoslate.com/why-evernorth-needed-20-million-more-xrp-just-to-stand-still/",
       "news:https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
       "news:https://cryptoslate.com/bitcoin-miner-terawulf-100-million-electricity-bills/",
-      "news:https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change/"
+      "news:https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change/",
+      "news:https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/",
+      "news:https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/",
+      "news:https://cryptoslate.com/bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end/",
+      "news:https://cryptoslate.com/trump-stablecoin-reserve-interest/"
     ]
   },
   "init": {
