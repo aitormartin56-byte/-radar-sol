@@ -134,8 +134,6 @@
       "grant:startup-accelerator-grant"
     ],
     "news": [
-      "news:https://cointelegraph.com/news/cftc-proposals-aimed-at-separating-prediction-markets-from-casino-gambling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "news:https://cryptoslate.com/ai-discovers-xrp-ledger-flaw-that-could-mint-18-trillion-tokens-and-put-94-billion-market-at-risk/",
       "news:https://cryptoslate.com/bitcoin-companies-are-learning-that-holding-forever-takes-cash/",
       "news:https://decrypt.co/380640/bitcoin-ethereum-solana-etfs-red-october",
       "news:https://decrypt.co/380637/zcash-plans-hide-keys-ai-quantum-attacks",
@@ -3133,7 +3131,9 @@
       "news:https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/",
       "news:https://cryptoslate.com/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation/",
       "news:https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/",
-      "news:https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/"
+      "news:https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/",
+      "news:https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/",
+      "news:https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/"
     ]
   },
   "init": {
