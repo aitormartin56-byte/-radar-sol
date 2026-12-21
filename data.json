@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21T09:31:03.000Z",
+  "updated_at": "2026-12-21T19:41:14.000Z",
   "counts": {
     "bounties": 0,
     "grants": 47,
-    "news": 0
+    "news": 1
   },
   "bounties": [],
   "grants": [
@@ -384,5 +384,11 @@
       "url": "https://superteam.fun/earn/grants/startup-accelerator-grant"
     }
   ],
-  "news": []
+  "news": [
+    {
+      "kind": "news",
+      "title": "Gala Games warns against trading GALA on Solana as Kraken and Bitget report transfer disruptions",
+      "url": "https://cryptoslate.com/gala-games-warns-against-trading-gala-on-solana-as-kraken-and-bitget-report-transfer-disruptions/"
+    }
+  ]
 }
