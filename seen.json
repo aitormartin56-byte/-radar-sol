@@ -134,8 +134,6 @@
       "grant:startup-accelerator-grant"
     ],
     "news": [
-      "news:https://cointelegraph.com/news/ledger-new-hardware-device-asia-wallet-tampering?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "news:https://cointelegraph.com/news/white-house-crypto-council-director-steps-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "news:https://cointelegraph.com/news/starknet-vote-ethereum-l2-exit-post-quantum-l1?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "news:https://cointelegraph.com/news/bitget-liquid-exploits-push-crypto-hacks-near-12b-q3?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "news:https://cointelegraph.com/markets/bitcoin-dips-korea-kospi-lowest-close-since-april?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3133,7 +3131,9 @@
       "news:https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/",
       "news:https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/",
       "news:https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/",
-      "news:https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/"
+      "news:https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/",
+      "news:https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "news:https://cryptoslate.com/defi-us-government-competition/"
     ]
   },
   "init": {
