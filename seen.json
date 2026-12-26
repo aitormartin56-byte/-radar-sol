@@ -134,8 +134,6 @@
       "grant:startup-accelerator-grant"
     ],
     "news": [
-      "news:https://cointelegraph.com/news/mastercard-bvnk-global-money-platform-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "news:https://cointelegraph.com/markets/bitcoin-price-breaks-under-80k-after-us-ppi-gains-most-in-over-4-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "news:https://decrypt.co/381068/blackrock-larry-fink-ai-data-center-halt-recession",
       "news:https://decrypt.co/381061/google-deepmind-ai-isnt-building-itself-writes-most-code",
       "news:https://decrypt.co/381057/mastercard-bvnk-global-money-platform-fiat-stablecoins",
@@ -3133,7 +3131,9 @@
       "news:https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/",
       "news:https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
       "news:https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/",
-      "news:https://cryptoslate.com/crypto-political-battles-white-house-congress/"
+      "news:https://cryptoslate.com/crypto-political-battles-white-house-congress/",
+      "news:https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "news:https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/"
     ]
   },
   "init": {
