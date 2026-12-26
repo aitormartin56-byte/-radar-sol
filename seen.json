@@ -134,12 +134,6 @@
       "grant:startup-accelerator-grant"
     ],
     "news": [
-      "news:https://decrypt.co/381068/blackrock-larry-fink-ai-data-center-halt-recession",
-      "news:https://decrypt.co/381061/google-deepmind-ai-isnt-building-itself-writes-most-code",
-      "news:https://decrypt.co/381057/mastercard-bvnk-global-money-platform-fiat-stablecoins",
-      "news:https://decrypt.co/381044/bitcoin-whipsaws-crypto-liquidations-near-1-billion",
-      "news:https://cryptoslate.com/machi-reopens-eth-long-seven-minutes-after-269000-liquidation-loss/",
-      "news:https://cryptoslate.com/bitcoins-100000-dream-slips-away-as-939-million-crypto-wipeout-pushes-traders-toward-78000/",
       "news:https://cryptoslate.com/trumps-crypto-policy-power-shifts-toward-sec-and-cftc-as-white-house-team-empties/",
       "news:https://cryptoslate.com/australia-eyes-a14-million-capital-rule-as-crypto-regulatory-crackdown-deepens/",
       "news:https://cointelegraph.com/news/binance-us-funding-valuation-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3133,7 +3127,13 @@
       "news:https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/",
       "news:https://cryptoslate.com/crypto-political-battles-white-house-congress/",
       "news:https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "news:https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/"
+      "news:https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/",
+      "news:https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "news:https://decrypt.co/385526/every-ai-tool-you-need-2027",
+      "news:https://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/",
+      "news:https://cryptoslate.com/bitcoin-rose-toward-50000-yet-long-term-holders-recorded-212-million-in-net-losses/",
+      "news:https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/",
+      "news:https://cryptoslate.com/blackrock-controls-nearly-nine-out-of-every-ten-dollars-traded-in-bitcoin-etfs-overnight/"
     ]
   },
   "init": {
