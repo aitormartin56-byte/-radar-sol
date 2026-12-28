@@ -134,8 +134,6 @@
       "grant:startup-accelerator-grant"
     ],
     "news": [
-      "news:https://decrypt.co/resources/what-is-a-hardware-wallet-crypto-cold-storage-explained",
-      "news:https://cryptoslate.com/native-bitcoin-collateral-on-aave-triggers-wbtc-pool-deficit/",
       "news:https://cryptoslate.com/binance-stock-put-options-lock-full-usdc-reserves-for-sellers/",
       "news:https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound",
       "news:https://cointelegraph.com/news/solana-shanghai-postponed-exceeding-event-cap?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound",
@@ -3133,7 +3131,9 @@
       "news:https://cryptoslate.com/chatgpt-arrived-after-young-workers-had-already-lost-ground-in-ai-exposed-jobs/",
       "news:https://cryptoslate.com/nine-major-altcoins-rallied-during-christmas-week-but-bitcoin-beat-seven-of-them/",
       "news:https://cryptoslate.com/one-openai-agent-wrote-a-love-letter-to-check-its-math-and-another-proposed-marriage/",
-      "news:https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/"
+      "news:https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/",
+      "news:https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank/",
+      "news:https://cryptoslate.com/disconnected-your-wallet-from-pala-your-nfts-could-still-be-at-risk/"
     ]
   },
   "init": {
