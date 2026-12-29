@@ -134,20 +134,6 @@
       "grant:startup-accelerator-grant"
     ],
     "news": [
-      "news:https://decrypt.co/381178/circle-40-emerging-markets-stablecoins-go-mainstream",
-      "news:https://cryptoslate.com/cardano-has-42-6-million-ada-left-under-its-current-treasury-spending-limit/",
-      "news:https://cryptoslate.com/usdc-processed-36-trillion-in-h1-transactions-but-circle-kept-just-7-cents-of-every-revenue-dollar/",
-      "news:https://cryptoslate.com/openai-research-model-questioned-wallet-permission-then-spent-testnet-eth-anyway-in-june-2026/",
-      "news:https://cryptoslate.com/cross-river-bank-links-2-4b-rlusd-to-core-banking-system/",
-      "news:https://cryptoslate.com/visa-and-mastercard-adopt-usdc-payouts-across-200-countries/",
-      "news:https://cointelegraph.com/news/lagarde-says-euro-area-economy-is-resilient-digital-euro-imminent?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "news:https://cointelegraph.com/news/bitget-to-discontinue-services-for-some-users-in-one-off-exercise?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "news:https://cryptoslate.com/bitcoins-inflation-hedge-has-a-hidden-cost-and-leverage-makes-it-worse/",
-      "news:https://cryptoslate.com/cardano-shifts-26m-to-usdcx-as-bridge-controls-freeze-payouts/",
-      "news:https://cointelegraph.com/news/solana-shows-resilience-but-some-areas-need-continued-observation-fidelity-says?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound",
-      "news:https://cointelegraph.com/news/circles-allaire-says-stablecoin-issuer-looking-to-enter-40-developing-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "news:https://decrypt.co/381213/tokenmaxxing-how-get-most-out-your-ai-models",
-      "news:https://cryptoslate.com/eclair-blocks-browser-requests-that-could-let-a-webpage-control-a-bitcoin-lightning-node/",
       "news:https://cryptoslate.com/the-hidden-trade-behind-strives-16-7-bitcoin-income-offer/",
       "news:https://cointelegraph.com/news/solana-shows-resilience-but-some-areas-need-continued-observation-fidelity-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "news:https://decrypt.co/381236/crypto-firms-launch-quantum-alliance-as-6-million-bitcoin-sit-exposed",
@@ -3133,7 +3119,21 @@
       "news:https://cryptoslate.com/justin-suns-father-trims-tron-inc-stake-by-223-million-as-rival-treasury-stocks-tumble/",
       "news:https://cryptoslate.com/bitcoins-53-billion-mystery-deepens-as-hidden-whitepaper-fingerprints-reveal-no-trace-of-satoshi-nakamoto/",
       "news:https://cryptoslate.com/21shares-pulls-the-plug-on-leveraged-dogecoin-sui-and-hyperliquid-etfs/",
-      "news:https://cryptoslate.com/ripples-rlusd-stablecoin-success-is-increasingly-happening-outside-the-xrp-ledger/"
+      "news:https://cryptoslate.com/ripples-rlusd-stablecoin-success-is-increasingly-happening-outside-the-xrp-ledger/",
+      "news:https://cointelegraph.com/news/tokenized-stocks-after-hours-trading-crypto-biz?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound",
+      "news:https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "news:https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "news:https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "news:https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
+      "news:https://decrypt.co/385708/china-ai-law-safety-liability-rules",
+      "news:https://cryptoslate.com/haiku-5-5-passed-120-courier-injury-tests-and-then-missed-41-alerts-during-simulated-shifts/",
+      "news:https://cryptoslate.com/bitcoin-rallies-6-as-active-addresses-hit-their-lowest-level-since-2020/",
+      "news:https://cryptoslate.com/bitcoin-holders-could-pay-twice-to-solve-a-problem-they-never-face/",
+      "news:https://cryptoslate.com/one-day-of-zcash-etf-net-inflows-beat-a-whole-christmas-week-for-bitcoin-etfs/",
+      "news:https://cryptoslate.com/bitwise-accounted-for-99-of-the-xrp-five-etfs-added-over-christmas-week/",
+      "news:https://cryptoslate.com/coinbase-closes-third-solana-transfer-alert-since-christmas-day/",
+      "news:https://cryptoslate.com/how-losses-on-less-than-half-of-bitcoin-can-erase-gains-across-the-rest/",
+      "news:https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/"
     ]
   },
   "init": {
