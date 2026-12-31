@@ -134,13 +134,6 @@
       "grant:startup-accelerator-grant"
     ],
     "news": [
-      "news:https://cointelegraph.com/markets/bitcoin-rally-could-revive-treasury-buying-but-easy-money-days-over?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "news:https://cryptoslate.com/french-mps-back-crypto-tax-and-stablecoin-swaps-take-the-hit/",
-      "news:https://cryptoslate.com/binance-opens-free-ai-trading-yet-user-liability-remains-100/",
-      "news:https://cointelegraph.com/markets/xrp-30-day-exchange-inflows-pass-6b-tokens-as-whales-move-to-the-sidelines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "news:https://cointelegraph.com/news/mt-gox-creditor-repayment-deadline-extended-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "news:https://cointelegraph.com/news/bitget-plans-thai-crypto-exchange-acquisition-weeks-after-388m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "news:https://cointelegraph.com/markets/jpmorgan-bitcoin-outperform-stocks-gold-annual-returns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "news:https://cointelegraph.com/news/blackrock-ishares-bitcoin-managed-protection-etf-pbit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "news:https://cointelegraph.com/markets/bitcoin-etfs-527m-inflows-biggest-since-september?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "news:https://decrypt.co/381392/mt-gox-pushes-repayment-deadline-to-2027-with-2-8b-in-bitcoin-still-to-distribute",
@@ -3133,7 +3126,14 @@
       "news:https://cryptoslate.com/how-an-ai-assistant-can-give-you-the-right-hotel-dates-and-still-miss-the-cancellation-deadline/",
       "news:https://cryptoslate.com/why-a-bitcoin-block-with-10-fewer-transactions-took-up-over-twice-the-space/",
       "news:https://cryptoslate.com/bitcoins-30-minute-rally-beat-every-two-hour-net-move-after-fed-minutes-this-year/",
-      "news:https://cryptoslate.com/kraken-struggles-to-restore-bank-transfers-across-brazil-mexico-and-argentina/"
+      "news:https://cryptoslate.com/kraken-struggles-to-restore-bank-transfers-across-brazil-mexico-and-argentina/",
+      "news:https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "news:https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "news:https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "news:https://cryptoslate.com/zcash-and-near-captured-97-of-december-trading-among-11-new-us-altcoin-etfs/",
+      "news:https://cryptoslate.com/cardanos-mithril-budget-drops-tools-that-could-turn-an-hour-of-operator-setup-into-five-minutes/",
+      "news:https://cryptoslate.com/ethereum-etf-outflows-fell-85-in-december-but-blackrock-accounted-for-the-entire-improvement/",
+      "news:https://cryptoslate.com/satoshi-nakamoto-may-own-another-1-billion-in-bitcoin-and-50-btc-reveal-why-counting-it-is-so-difficult/"
     ]
   },
   "init": {
