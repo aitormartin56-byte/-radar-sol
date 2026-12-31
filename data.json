@@ -1,11 +1,24 @@
 {
-  "updated_at": "2026-12-31T17:05:39.000Z",
+  "updated_at": "2026-12-31T22:46:49.000Z",
   "counts": {
-    "bounties": 0,
+    "bounties": 1,
     "grants": 47,
     "news": 0
   },
-  "bounties": [],
+  "bounties": [
+    {
+      "kind": "bounty",
+      "title": "RaptorX Research Challenge 2027: Ask Better Questions. Find Better Alpha.",
+      "reward": "350 USDC",
+      "type": "bounty",
+      "sponsor": "RaptorX Labs",
+      "deadline": "2027-01-26T04:59:59.000Z",
+      "time_left": "cierra en 25 días",
+      "submissions": 0,
+      "url": "https://superteam.fun/earn/listing/raptorx-research-challenge-2027-ask-better-questions-find-better-alpha",
+      "featured": false
+    }
+  ],
   "grants": [
     {
       "kind": "grant",
