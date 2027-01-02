@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T20:15:53.000Z",
+  "updated_at": "2027-01-02T01:27:06.000Z",
   "counts": {
     "bounties": 1,
     "grants": 47,
@@ -14,7 +14,7 @@
       "sponsor": "RaptorX Labs",
       "deadline": "2027-01-26T04:59:59.000Z",
       "time_left": "cierra en 24 días",
-      "submissions": 74,
+      "submissions": 83,
       "url": "https://superteam.fun/earn/listing/raptorx-research-challenge-2027-ask-better-questions-find-better-alpha",
       "featured": false
     }
